@@ -139,7 +139,7 @@ The program runs in the console and displays ticket booking status for each user
 
 **Yash Dhawale**
 
-GitHub: https://github.com/your-username
+GitHub: https://github.com/YashRaj2407/MultiThreadedTicketSystem
 
 ---
 
